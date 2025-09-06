@@ -35,7 +35,7 @@ State_Name, District_Name, Crop_Year, Season, Crop, Area, Production
 ```
 
 * `Yield` is calculated as `Production / Area`.
-* Example dataset: [India Crop Production Dataset](#https://www.kaggle.com/datasets/abhinand05/crop-production-in-india) 
+* Example dataset: [India Crop Production Dataset](https://www.kaggle.com/datasets/abhinand05/crop-production-in-india)
 
 ---
 
